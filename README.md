@@ -4,15 +4,10 @@
 
 ### `CS student` • `AI Enthusiast` • `Problem Solver`
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=435&lines=AI+%26+Machine+Learning+Explorer;Computer+Vision+Developer;Deep+Learning+Enthusiast;Code+%7C+Create+%7C+Innovate" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=435&lines=AI+%26+Machine+Learning+Explorer;Agentic+Developer;Deep+Learning+Enthusiast;Code+%7C+Create+%7C+Innovate" alt="Typing SVG" />
 
 </div>
 
-<p align="left">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=1E90FF&width=420&lines=Software+Engineer;Always+Learning+Something+New" alt="Typing SVG" />
-  </a>
-</p>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abdelrahmanelhabian/)
 
