@@ -1,6 +1,12 @@
-<h1 align="center">
-  👋 Hi! I'm Abdelrahman Elhabian
-</h1>
+<div align="center">
+
+# 👨‍💻 Abdelrahman Elhabian
+
+### `CS student` • `AI Enthusiast` • `Problem Solver`
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=435&lines=AI+%26+Machine+Learning+Explorer;Computer+Vision+Developer;Deep+Learning+Enthusiast;Code+%7C+Create+%7C+Innovate" alt="Typing SVG" />
+
+</div>
 
 <p align="left">
   <a href="https://git.io/typing-svg">
